@@ -1,0 +1,15 @@
+{
+	"mtVersion": "original",
+	"playfields": 2,
+	"modifiers": [
+		["drunk", "DrunkXModifier", "", -1],
+		["tipsyLane", "TipsyX", "lane", -1, 5],
+		["mini", "MiniModifier", "", "-1"],
+		["stealth", "StealthModifier", "", -1]
+	],
+	"events": [
+		["set", [1, "0.5, drunk"]],
+		["set", ["3", "1, stealth"], [true, 2, 2]],
+		["set", [4, "0, stealth"], [true, 2, 2]]
+	]
+}

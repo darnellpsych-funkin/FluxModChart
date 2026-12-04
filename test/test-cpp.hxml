@@ -1,0 +1,7 @@
+# las mismas pruebas compiladas a C++ (hxcpp), como en el juego: haxe test/test-cpp.hxml y después /tmp/fluxmodchart_cpp/TestMT
+-cp src
+-cp test/stubs
+-cp test
+-main TestMT
+-cpp /tmp/fluxmodchart_cpp
+-D HXCPP_SILENT

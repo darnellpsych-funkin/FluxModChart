@@ -1,0 +1,12 @@
+{
+	"name": "fluxmodchart",
+	"url": "https://github.com/darnellpsych-funkin/FluxModChart",
+	"description": "Add-on de modcharts para Flux Engine encima de FunkinModchart: los modcharts de Modcharting Tools (modchart.json, startMod, ease, set, customMods y más de 240 modificadores) con las mismas cuentas.",
+	"tags": ["fnf", "modchart", "modcharting-tools", "psych", "flixel"],
+	"version": "1.0.0",
+	"releasenote": "Compatibilidad con Modcharting Tools (original, fork de EdwhakKB y fork de Glowsoony) encima de FunkinModchart.",
+	"classPath": "src",
+	"dependencies": {
+		"funkin-modchart": ""
+	}
+}
